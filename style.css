@@ -23,7 +23,7 @@ html, body {
 
 }
 .hero{
-    background:linear-gradient(rgb(255, 252, 252),rgb(255, 255, 255));
+    background:linear-gradient(rgb(228, 254, 255),rgb(255, 255, 255));
 
 }
 .hero h1 {font-weight: 400;font-size: clamp(42px,3vw,90px);}
@@ -229,7 +229,7 @@ position: relative;
   border:1px solid rgba(150,150,150,0.1);
     backdrop-filter: blur(10px) saturate(120%);
     -webkit-backdrop-filter: blur(10px) saturate(120%); /* iOS/Safari */
-  background:linear-gradient(200deg,rgba(226, 225, 225, 0) 50%,rgb(255, 253, 253),rgba(255, 255, 255, 0.7));
+  background:linear-gradient(200deg,rgba(226, 225, 225, 0) 50%,rgb(255, 245, 245),rgba(255, 255, 255, 0.7));
   box-shadow: rgba(0,0,0,0.025) 1px 1px 10px;
   cursor: pointer;
   display: inline-block;
